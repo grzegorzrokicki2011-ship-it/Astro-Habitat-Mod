@@ -1,0 +1,6 @@
+# Ignore macOS, Windows thumbnail, and common IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

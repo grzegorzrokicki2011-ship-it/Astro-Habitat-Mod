@@ -1,0 +1,5 @@
+W tym pliku znajdziesz placeholder dla skompilowanej paczki. Skopiuj tu finalny plik .pak po jego wygenerowaniu.
+
+Nazwa docelowa pliku: astrohabitatmod_v0.1.pak
+
+Jeśli chcesz, żebym automatycznie utworzył Release i dodał tam plik, odpowiedz: "Proszę o release".

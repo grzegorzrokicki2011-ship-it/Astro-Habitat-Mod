@@ -1,0 +1,10 @@
+{
+  "name": "astrohabitatmod",
+  "displayName": "Astro Habitat Mod",
+  "version": "0.1.0",
+  "author": "grzegorzrokicki2011-ship-it",
+  "description": "Adds Planet-Crafter-style base compartments and a Compartment Printer to Astroneer. Prototype build: placeholder assets.",
+  "gameVersion": "latest",
+  "loader": "Astro Mod Loader",
+  "dependencies": []
+}
